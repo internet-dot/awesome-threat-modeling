@@ -74,3 +74,4 @@ Good tools for generating DFDs:
 * [ThreatSpec](https://threatspec.org/)
 * [Threat Model SDK](https://github.com/stevespringett/threatmodel-sdk)
 * [TaaC-AI](https://github.com/yevh/TaaC-AI)
+* [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Local-first runtime security for AI coding agents. Intercepts shell commands, secret reads, and MCP changes before execution with configurable protection levels.
